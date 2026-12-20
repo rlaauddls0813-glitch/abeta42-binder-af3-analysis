@@ -1,0 +1,25 @@
+[{
+ "name": "binder9",
+ "modelSeeds": [
+  "1811231249"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "DAEFRHDSGYEVHHQKLVFFAEDVGSNKGAIIGLMVGGVVIA",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "proteinChain": {
+    "sequence": "EVDFREMWSDMHNVRRELMRKVEEGMSVSEMIEELNKEIQEIIIDHGIDNMELIISYTENNEISYELVTKGPMDWWTLIHMMMMGTMIRFWLRIELWRIS",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

@@ -1,0 +1,5 @@
+ALPHAFOLD SERVER OUTPUT NOTICE
+
+The structure predictions and derived data in this folder were generated using the Google DeepMind AlphaFold Server. They are provided under and subject to the AlphaFold Server Output Terms of Use included as terms_of_use.md and available at: https://alphafoldserver.com/output-terms
+
+These data are theoretical predictions for non-commercial use only. They are not experimentally validated and are not intended for clinical use.

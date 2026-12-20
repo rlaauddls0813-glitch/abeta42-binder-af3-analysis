@@ -1,0 +1,39 @@
+{
+ "chain_ids": [
+  "A",
+  "B"
+ ],
+ "chain_iptm": [
+  0.54,
+  0.54
+ ],
+ "chain_pair_iptm": [
+  [
+   0.3,
+   0.54
+  ],
+  [
+   0.54,
+   0.83
+  ]
+ ],
+ "chain_pair_pae_min": [
+  [
+   0.76,
+   2.61
+  ],
+  [
+   2.26,
+   0.76
+  ]
+ ],
+ "chain_ptm": [
+  0.3,
+  0.83
+ ],
+ "fraction_disordered": 0.18,
+ "has_clash": 0.0,
+ "iptm": 0.54,
+ "ptm": 0.77,
+ "ranking_score": 0.68
+}
